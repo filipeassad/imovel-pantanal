@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "secondary": "#f97316",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Cadastro - EstateHub</title>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<div class="flex h-full grow flex-col">
+<!-- Header/Navigation -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 px-6 md:px-20 py-4 bg-white dark:bg-slate-900">
+<div class="flex items-center gap-3 text-primary">
+<div class="size-8 flex items-center justify-center bg-primary text-white rounded-lg">
+<span class="material-symbols-outlined">domain</span>
+</div>
+<h2 class="text-slate-900 dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">EstateHub</h2>
+</div>
+<div class="flex items-center gap-4">
+<span class="hidden md:inline text-slate-600 dark:text-slate-400 text-sm">Já tem uma conta?</span>
+<a class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 border border-primary text-primary hover:bg-primary/5 text-sm font-bold leading-normal transition-colors" href="#">
+<span>Login</span>
+</a>
+</div>
+</header>
+<!-- Main Content Container -->
+<main class="flex-1 flex items-center justify-center p-6 bg-gradient-to-br from-primary/5 to-secondary/5">
+<div class="w-full max-w-[520px] bg-white dark:bg-slate-900 rounded-xl shadow-xl border border-slate-200 dark:border-slate-800 overflow-hidden">
+<!-- Decorative Top Bar -->
+<div class="h-2 w-full bg-gradient-to-r from-primary via-primary to-secondary"></div>
+<div class="p-8 md:p-10">
+<!-- Heading -->
+<div class="mb-8 text-center md:text-left">
+<h1 class="text-slate-900 dark:text-white text-3xl font-black leading-tight tracking-tight mb-2">Criar Conta</h1>
+<p class="text-slate-600 dark:text-slate-400 text-base">Junte-se ao EstateHub e encontre o imóvel dos seus sonhos ou gerencie suas vendas.</p>
+</div>
+<!-- Registration Form -->
+<form class="flex flex-col gap-5">
+<!-- Full Name -->
+<div class="flex flex-col gap-2">
+<label class="text-slate-900 dark:text-slate-200 text-sm font-semibold">Nome Completo</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-[20px]">person</span>
+<input class="flex w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 h-12 pl-10 pr-4 text-slate-900 dark:text-white focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all placeholder:text-slate-400" name="nome" placeholder="Seu nome completo" required="" type="text"/>
+</div>
+</div>
+<!-- Email -->
+<div class="flex flex-col gap-2">
+<label class="text-slate-900 dark:text-slate-200 text-sm font-semibold">E-mail</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-[20px]">mail</span>
+<input class="flex w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 h-12 pl-10 pr-4 text-slate-900 dark:text-white focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all placeholder:text-slate-400" name="email" placeholder="exemplo@email.com" required="" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+<!-- WhatsApp -->
+<div class="flex flex-col gap-2">
+<label class="text-slate-900 dark:text-slate-200 text-sm font-semibold">WhatsApp</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-[20px]">chat</span>
+<input class="flex w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 h-12 pl-10 pr-4 text-slate-900 dark:text-white focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all placeholder:text-slate-400" name="whatsapp" placeholder="(00) 00000-0000" type="tel"/>
+</div>
+</div>
+<!-- Role -->
+<div class="flex flex-col gap-2">
+<label class="text-slate-900 dark:text-slate-200 text-sm font-semibold">Perfil</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-[20px]">badge</span>
+<select class="flex w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 h-12 pl-10 pr-4 text-slate-900 dark:text-white focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all appearance-none cursor-pointer" name="papel">
+<option value="CLIENTE">Cliente</option>
+<option value="CORRETOR">Corretor</option>
+<option value="ADMIN">Administrador</option>
+</select>
+</div>
+</div>
+</div>
+<!-- Password -->
+<div class="flex flex-col gap-2">
+<label class="text-slate-900 dark:text-slate-200 text-sm font-semibold">Senha</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-[20px]">lock</span>
+<input class="flex w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 h-12 pl-10 pr-12 text-slate-900 dark:text-white focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all placeholder:text-slate-400" name="senha_hash" placeholder="Crie uma senha forte" required="" type="password"/>
+<button class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200" type="button">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+</div>
+<!-- Terms -->
+<div class="flex items-start gap-3 py-2">
+<input class="mt-1 rounded border-slate-300 text-primary focus:ring-primary" id="terms" type="checkbox"/>
+<label class="text-sm text-slate-600 dark:text-slate-400" for="terms">
+                                    Concordo com os <a class="text-primary hover:underline font-medium" href="#">Termos de Uso</a> e <a class="text-primary hover:underline font-medium" href="#">Política de Privacidade</a>.
+                                </label>
+</div>
+<!-- Submit Button -->
+<button class="mt-2 flex w-full items-center justify-center gap-2 rounded-lg bg-primary hover:bg-blue-700 text-white h-14 text-base font-bold transition-all shadow-lg shadow-primary/20" type="submit">
+<span>Cadastrar Agora</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</form>
+<!-- Social Registration -->
+<div class="mt-8 flex flex-col gap-4">
+<div class="relative flex items-center">
+<div class="flex-grow border-t border-slate-200 dark:border-slate-700"></div>
+<span class="mx-4 flex-shrink text-xs font-semibold uppercase tracking-wider text-slate-400">Ou continue com</span>
+<div class="flex-grow border-t border-slate-200 dark:border-slate-700"></div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="flex items-center justify-center gap-2 rounded-lg border border-slate-200 dark:border-slate-700 h-12 px-4 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors">
+<img alt="Google icon" class="size-4" data-alt="Google logo icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYjAR9tAHXG74BmNvZMGR9dB9zxEPSFkmriLvcoVqKsX4LZ25wd8ZZjqP8DT6Fjc8XZN2se-eU9H0lSMje6M3H-OAuNiI4DWrvsatBl5nuFt6KHrI-N-cbH1GE7oATMui0bjc8aoRPgC1n-j0jO1fJF7H9F0Ox8zFwMqbm6u21JpLwpEnhKqvQJjlD1rwYfWv4ebkmXlTSQPX9ZtGWgNoeZLvG2Yv4MNAe-ru8iJF7vWmLhgafgDqexHuUctzZ7AaYgyrTXN6OFi3u"/>
+<span class="text-sm font-semibold">Google</span>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-lg border border-slate-200 dark:border-slate-700 h-12 px-4 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors">
+<span class="material-symbols-outlined text-[#1877F2]">social_leaderboard</span>
+<span class="text-sm font-semibold">Facebook</span>
+</button>
+</div>
+</div>
+<!-- Login link for mobile -->
+<div class="mt-8 text-center md:hidden">
+<p class="text-sm text-slate-600 dark:text-slate-400">
+                                Já tem uma conta? <a class="text-primary font-bold hover:underline" href="#">Faça login</a>
+</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Simple Footer -->
+<footer class="py-6 px-10 text-center text-slate-500 dark:text-slate-400 text-sm">
+                © 2024 EstateHub. Todos os direitos reservados.
+            </footer>
+</div>
+</div>
+</body></html>
